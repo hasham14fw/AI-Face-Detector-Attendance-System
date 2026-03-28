@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.vscode/
+Attendance.xlsx
+images/*.jpg
+!images/placeholder.txt
+students_db.pkl
